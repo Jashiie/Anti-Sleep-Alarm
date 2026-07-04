@@ -1,0 +1,14 @@
+# Driver Drowsiness Detection Using IR Sensor
+This project was developed as part of first year engineering team project.
+
+## My Contributions
+-Led the hardware assembling and integration of the project.
+-Connected and tested the IR sensor , buzzer and Arduino board.
+-Calibrated the IR sensor to ensure reliable operation.
+-Assited in uploading and testing Arduino program.
+
+## What I Learned
+-Basics of Arduino hardware setup 
+-Working with IR sensors
+-Sensor calibration
+-Team collaboration in projects
