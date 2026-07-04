@@ -1,6 +1,17 @@
 # Driver Drowsiness Detection Using IR Sensor
 This project was developed as part of first year engineering team project.
 
+## Feature
+-Detects prolonged eye closure
+-Sounds a buzzer alarm
+-Arduino based project implementation
+
+## Components
+-Arduino Nano
+-IR Sensor
+-Buzzer
+-Jumper wire
+
 ## My Contributions
 -Led the hardware assembling and integration of the project.
 -Connected and tested the IR sensor , buzzer and Arduino board.
